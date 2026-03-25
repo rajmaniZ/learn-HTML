@@ -1,0 +1,1271 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <section id="intro">
+        <div class="topic">
+            <h1><span class="section-num">01</span> HTML</h1>
+            <p>
+                <b>HTML (HyperText Markup Language)</b> is the standard markup language
+                used to create and structure content on web pages.
+            </p>
+
+            <h2>What does "Markup" mean?</h2>
+            <p>Adding special symbols <b>(tags)</b> to text to define its structure and meaning.</p>
+
+            <h2>Why HTML is called Markup Language?</h2>
+            <ul class="list">
+                <li>Earlier, people used to mark documents with <b>pen</b></li>
+                <li>To show headings, bold text, notes, etc.</li>
+                <li>HTML does the same using <b>tags</b></li>
+            </ul>
+
+            <h2>Structure of Web Technology</h2>
+            <div class="diff_img">
+                <div class="img-card">
+                    <img src="html example.png" alt="HTML Logo">
+                    <h1>HTML</h1>
+                    <p>Structure of Webpage</p>
+                </div>
+                <div class="img-card">
+                    <img src="css example.png" alt="CSS Logo">
+                    <h1>CSS</h1>
+                    <p>Styling &amp; Layout</p>
+                </div>
+                <div class="img-card">
+                    <img src="installing js.png" alt="CSS Logo">
+                    <h1>Writing JavaScript</h1>
+                    <p>Builing the Logic</p>
+                </div>
+                <div class="img-card">
+                    <img src="js example.png" alt="JavaScript Logo">
+                    <h1>JavaScript</h1>
+                    <p>Behavior &amp; Interaction</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="element-tag">
+        <div class="topic">
+            <h1><span class="section-num">02</span> Element &amp; Tag</h1>
+
+            <h2>Element</h2>
+            <p>
+                In HTML, an <b>element</b> is an individual component of a webpage.
+                It's the combination of tags and the content inside them.
+                Think of the tags as the <em>"bread"</em> and the content as the <em>"sandwich filling."</em>
+            </p>
+
+            <h2>Tag</h2>
+            <p>
+                A <b>tag</b> is a piece of instructional code that tells a web browser
+                how to display or organize a specific piece of content.
+            </p>
+
+            <h2>Why "Tags" use Brackets?</h2>
+            <p>
+                Tags always use angle brackets — <code class="inline">&lt;</code> and
+                <code class="inline">&gt;</code> — for a very specific reason: <b>differentiation.</b>
+            </p>
+            <p>
+                Without those brackets, the browser wouldn't know the difference between the
+                words you want people to read and the instructions you are giving the computer.
+            </p>
+
+            <div class="note-box orange">
+                <strong>🎬 Analogy — Director &amp; Actor</strong>
+                If you are a director giving a script to an actor, you might write:<br><br>
+                <em>[Shouting] "Get out of here!"</em><br><br>
+                The brackets tell the actor <b>how to say it</b>, rather than telling them to
+                actually speak the word "shouting." HTML tags are the <b>"director's notes"</b> for your browser.
+            </div>
+
+            <!-- Q&A Toggle -->
+            <button class="Question" onclick="toggleAnswer('qa-tagvselement')">Tag vs. Element??</button>
+            <div class="answer" id="qa-tagvselement">
+                <b>Tag:</b> Just the code inside brackets — <code class="inline">&lt;p&gt;</code><br><br>
+                <b>Element:</b> The whole package — <em>Opening Tag + Content + Closing Tag</em><br><br>
+                Example: <code class="inline">&lt;p&gt;Hello World!&lt;/p&gt;</code> is a <b>paragraph element</b>.
+            </div>
+        </div>
+    </section>
+
+    <section id="anatomy">
+        <div class="topic">
+            <h1><span class="section-num">03</span> The Anatomy of an HTML Element</h1>
+            <p>Most elements follow a specific structure. Let's look at a standard paragraph element:</p>
+
+            <!-- Visual Anatomy -->
+            <div class="anatomy-box">
+                <div class="anatomy-visual">
+                    <span class="tag-open">&lt;p class="greeting"&gt;</span>
+                    &nbsp;
+                    <span class="tag-content">Hello World!</span>
+                    &nbsp;
+                    <span class="tag-close">&lt;/p&gt;</span>
+                </div>
+                <div class="anatomy-label">
+                    <div><span style="color:#166534">■</span><br>Opening Tag<br>+ Attribute</div>
+                    <div><span style="color:#0284c7">■</span><br>Content</div>
+                    <div><span style="color:#dc2626">■</span><br>Closing Tag</div>
+                </div>
+            </div>
+
+            <h3>1. The Opening Tag</h3>
+            <p>
+                This marks the <b>beginning</b> of the element. It consists of the element name
+                (like <code class="inline">p</code>, <code class="inline">h1</code>, or
+                <code class="inline">div</code>) wrapped in angle brackets <code class="inline">&lt; &gt;</code>.
+            </p>
+
+            <h3>2. The Closing Tag</h3>
+            <p>
+                This marks the <b>end</b> of the element. It looks just like the opening tag but
+                includes a <b>forward slash</b> <code class="inline">/</code> before the element name:
+                <code class="inline">&lt;/p&gt;</code>
+            </p>
+            <div class="note-box red">
+                <strong>⚠️ Warning</strong>
+                Forgetting the closing tag is the <b>#1 cause</b> of "broken" layouts!
+            </div>
+            <button class="Question" onclick="toggleAnswer('qa-nested')">Why we use "/" inside the closing tag.</button>
+            <div class="answer" id="qa-nested">
+                Tells the browser: "Stop applying this logic here." The Forward Slash (/) is the critical signal for
+                termination
+            </div>
+            <h3>3. The Content</h3>
+            <p>
+                This is the actual information (text, images, or other elements) that sits
+                <b>between</b> the opening and closing tags.
+                In the example above, <em>"Hello World!"</em> is the content.
+            </p>
+
+            <h3>4. Attributes</h3>
+            <p>Attributes provide <b>extra information</b> about the element. They always sit inside the opening tag.
+            </p>
+            <ul class="list">
+                <li><b>Name:</b> The type of attribute (e.g., <code class="inline">class</code>, <code
+                        class="inline">id</code>, <code class="inline">href</code>, <code class="inline">src</code>)
+                </li>
+                <li><b>Value:</b> The specific setting, usually wrapped in quotes (e.g., <code
+                        class="inline">"greeting"</code>)</li>
+            </ul>
+
+            <h2>Special Cases: Void Elements (Self-Closing Tags)</h2>
+            <p>
+                Not every element is a "sandwich." Some elements are <b>self-closing</b> (or "void")
+                because they don't wrap around content — they just <em>insert</em> something into the page.
+            </p>
+            <div class="void-grid">
+                <div class="void-card">
+                    <code>&lt;img src="img.jpg"&gt;</code>
+                    <p>Inserts an image</p>
+                </div>
+                <div class="void-card">
+                    <code>&lt;br&gt;</code>
+                    <p>A line break</p>
+                </div>
+                <div class="void-card">
+                    <code>&lt;input type="text"&gt;</code>
+                    <p>A form field</p>
+                </div>
+                <div class="void-card">
+                    <code>&lt;hr&gt;</code>
+                    <p>A horizontal rule</p>
+                </div>
+                <div class="void-card">
+                    <code>&lt;meta charset="UTF-8"&gt;</code>
+                    <p>Page metadata</p>
+                </div>
+            </div>
+
+            <h2>Nested Anatomy</h2>
+            <p>
+                Elements can also be <b>"nested,"</b> meaning one element sits <em>inside</em> another.
+                This creates a <b>parent-child</b> relationship:
+            </p>
+            <pre>&lt;div&gt;              &lt;!-- Parent --&gt;
+  &lt;p&gt;This paragraph is a child of the div.&lt;/p&gt;
+&lt;/div&gt;</pre>
+
+
+        </div>
+    </section>
+
+    <section id="metadata">
+        <div class="topic">
+            <h1><span class="section-num">04</span> Metadata in HTML</h1>
+            <p>
+                In web development, metadata sits inside the <code class="inline">&lt;head&gt;</code>
+                section of your code. It isn't <b>visible</b> on the webpage itself, but it tells
+                the browser and search engines (like Google) how to handle the page.
+            </p>
+
+            <h2>Common HTML Metadata</h2>
+            <table class="html-table">
+                <tr>
+                    <th>Meta Tag</th>
+                    <th>Purpose</th>
+                </tr>
+                <tr>
+                    <td><code class="inline">&lt;meta name="description"&gt;</code></td>
+                    <td class="desc">A summary of the page (shown in Google search results)</td>
+                </tr>
+                <tr>
+                    <td><code class="inline">&lt;meta name="keywords"&gt;</code></td>
+                    <td class="desc">Words that tell search engines what the page is about</td>
+                </tr>
+                <tr>
+                    <td><code class="inline">&lt;meta name="author"&gt;</code></td>
+                    <td class="desc">Who created the page</td>
+                </tr>
+                <tr>
+                    <td><code class="inline">&lt;meta name="viewport"&gt;</code></td>
+                    <td class="desc">Instructions on how to scale on mobile vs. desktop</td>
+                </tr>
+                <tr>
+                    <td><code class="inline">&lt;meta charset="UTF-8"&gt;</code></td>
+                    <td class="desc">Sets the character encoding — supports all languages</td>
+                </tr>
+            </table>
+
+            <h2>Real-World Examples of Metadata</h2>
+            <ul class="list">
+                <li><b>Photos:</b> GPS location, camera model, time taken</li>
+                <li><b>Emails:</b> "Subject," "From," "To," and "Time Sent" fields</li>
+                <li><b>Music Files:</b> Artist name, Album title, Track number on an MP3</li>
+            </ul>
+
+            <div class="note-box green">
+                <strong>Why is it important?</strong>
+                Without metadata, the digital world would be a mess. It allows us to sort, search,
+                and filter massive amounts of information instantly. Without it, Google wouldn't know
+                which websites to show you, and your phone couldn't group your photos by "Last Summer."
+            </div>
+            <p style="padding-left:60px;font-style:italic;color:var(--muted);">
+                Used for SEO, responsiveness, and encoding.
+            </p>
+
+            <button class="Question" onclick="toggleAnswer('qa-viewport')">What does viewport do?</button>
+            <div class="answer" id="qa-viewport">
+                <code
+                    class="inline">&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</code><br><br>
+                This tells the browser: <em>"Match your width to the device's screen width."</em><br>
+                Without it, mobile browsers will zoom out and make everything tiny. It is the
+                foundation of <b>Responsive Web Design</b>.
+            </div>
+        </div>
+    </section>
+
+    <section id="first-webpage">
+        <div class="topic">
+            <h1><span class="section-num">05</span> Making Our First Webpage</h1>
+
+            <div class="step-card">
+                <h4><span class="step-number">1</span> The "Skeleton" (The Boilerplate)</h4>
+                <p style="padding:10px 0 0 0;">
+                    Every HTML file needs a basic structure to tell the browser:<br>
+                    <em>"Hey! I am a website, not just a random text file."</em>
+                </p>
+            </div>
+
+            <pre>&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+    &lt;title&gt;My First Page&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;Hello, World!&lt;/h1&gt;
+    &lt;p&gt;I just built my first web page.&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+
+            <div class="step-card">
+                <h4><span class="step-number">2</span> Understanding the Parts</h4>
+                <ul style="padding:10px 0 0 20px;list-style:disc;">
+                    <li><code class="inline">&lt;!DOCTYPE html&gt;</code> — Shout-out to the browser: <em>"I'm using
+                            modern HTML!"</em></li>
+                    <li><code class="inline">&lt;html&gt;</code> — The "container" for everything. Nothing goes outside
+                        this.</li>
+                    <li><code class="inline">&lt;head&gt;</code> — The metadata zone. Contains info about the page.</li>
+                    <li><code class="inline">&lt;body&gt;</code> — The "Stage." Everything here is what the user sees.
+                    </li>
+                </ul>
+            </div>
+
+            <div class="step-card">
+                <h4><span class="step-number">3</span> Saving Your Work</h4>
+                <ul style="padding:10px 0 0 20px;list-style:disc;">
+                    <li>Go to <b>File &gt; Save As</b></li>
+                    <li>Name the file <code class="inline">index.html</code></li>
+                    <li><b>Crucial:</b> Make sure the file extension is <code class="inline">.html</code>, NOT <code
+                            class="inline">.txt</code></li>
+                </ul>
+            </div>
+
+            <div class="step-card">
+                <h4><span class="step-number">4</span> The Big Reveal</h4>
+                <p style="padding:10px 0 0 0;">
+                    Go to your folder, <b>double-click</b> the file.<br>
+                    Your browser (Chrome, Safari, or Edge) will open it.<br>
+                    <b>Congratulations!</b> You are no longer just a <em>"user"</em> of the internet — you are a
+                    <em>creator.</em>
+                </p>
+            </div>
+
+            <button class="Question" onclick="toggleAnswer('qa-indexname')">Why name it index.html? (Click to
+                Reveal)</button>
+            <div class="answer" id="qa-indexname">
+                Web servers (like Apache or Nginx) automatically look for a file named
+                <code class="inline">index.html</code> when someone visits a website.<br><br>
+                If your file is named <code class="inline">page.html</code>, the server won't find it
+                automatically — you'd have to type the full URL. <b>index.html</b> is the "front door"
+                of every website folder.
+            </div>
+        </div>
+    </section>
+
+    <section id="text-formatting">
+        <div class="topic">
+            <h1><span class="section-num">06</span> Text Formatting</h1>
+            <p>HTML provides several tags to format text:</p>
+
+            <table class="html-table">
+                <tr>
+                    <th>Tag</th>
+                    <th>Output</th>
+                    <th>Use</th>
+                </tr>
+                <tr>
+                    <td><code class="inline">&lt;b&gt;Bold&lt;/b&gt;</code></td>
+                    <td class="desc"><b>Bold</b></td>
+                    <td class="desc">Visual bold (no semantic meaning)</td>
+                </tr>
+                <tr>
+                    <td><code class="inline">&lt;strong&gt;Important&lt;/strong&gt;</code></td>
+                    <td class="desc"><strong>Important</strong></td>
+                    <td class="desc">Bold + semantic importance (used by screen readers)</td>
+                </tr>
+                <tr>
+                    <td><code class="inline">&lt;i&gt;Italic&lt;/i&gt;</code></td>
+                    <td class="desc"><i>Italic</i></td>
+                    <td class="desc">Visual italic</td>
+                </tr>
+                <tr>
+                    <td><code class="inline">&lt;em&gt;Emphasis&lt;/em&gt;</code></td>
+                    <td class="desc"><em>Emphasis</em></td>
+                    <td class="desc">Italic + semantic stress</td>
+                </tr>
+                <tr>
+                    <td><code class="inline">&lt;u&gt;Underline&lt;/u&gt;</code></td>
+                    <td class="desc"><u>Underline</u></td>
+                    <td class="desc">Underlined text</td>
+                </tr>
+                <tr>
+                    <td><code class="inline">H&lt;sub&gt;2&lt;/sub&gt;O</code></td>
+                    <td class="desc">H<sub>2</sub>O</td>
+                    <td class="desc">Subscript (used in chemical formulas)</td>
+                </tr>
+                <tr>
+                    <td><code class="inline">x&lt;sup&gt;2&lt;/sup&gt;</code></td>
+                    <td class="desc">x<sup>2</sup></td>
+                    <td class="desc">Superscript (used in math powers)</td>
+                </tr>
+            </table>
+
+            <pre>&lt;b&gt;Bold&lt;/b&gt;
+&lt;i&gt;Italic&lt;/i&gt;
+&lt;u&gt;Underline&lt;/u&gt;
+&lt;strong&gt;Important&lt;/strong&gt;
+&lt;em&gt;Emphasis&lt;/em&gt;
+H&lt;sub&gt;2&lt;/sub&gt;O
+x&lt;sup&gt;2&lt;/sup&gt;</pre>
+
+            <button class="Question" onclick="toggleAnswer('qa-bvstrong')">&lt;b&gt; vs &lt;strong&gt; — What's the
+                difference? (Click to Reveal)</button>
+            <div class="answer" id="qa-bvstrong">
+                <b>&lt;b&gt;</b> is purely visual — it makes text bold with no extra meaning.<br><br>
+                <b>&lt;strong&gt;</b> tells the browser (and screen readers for the visually impaired)
+                that this text is <em>important</em>. Always prefer <code class="inline">&lt;strong&gt;</code>
+                when the content genuinely matters — it's better for SEO and accessibility.
+            </div>
+        </div>
+    </section>
+
+    <section id="lists">
+        <div class="topic">
+            <h1><span class="section-num">07</span> Lists</h1>
+            <p>Lists are used to group a set of related items. HTML has three main types of lists:</p>
+            <ul class="list">
+                <li><b>Parent Tag:</b> <code>&lt;ul&gt;</code> (Unordered List)/<code>&lt;ol&gt;</code> (Ordered List)/<code>&lt;dl&gt;</code> (Description list)    <li><b>Child Tag:</b> <code>&lt;li&gt;</code> (List Item)</li>
+            </ul>
+            <div>
+                <div>
+                    <h2>Unordered List <code class="inline">&lt;ul&gt;</code></h2>
+                    <p>Used when the order of the items <b>does not matter</b> (e.g., a list of ingredients or a
+                        menu). By default, the browser displays these with solid circular bullets.
+                    </p>
+                    <pre style="margin:0;">&lt;ul&gt;
+  &lt;li&gt;HTML&lt;/li&gt;
+  &lt;li&gt;CSS&lt;/li&gt;
+  &lt;li&gt;JavaScript&lt;/li&gt;
+&lt;/ul&gt;</pre>
+                    <div class="output-box">
+                        <ul>
+                            <li>HTML</li>
+                            <li>CSS</li>
+                            <li>JavaScript</li>
+                        </ul>
+                    </div>
+                </div>
+                <div>
+                    <h2>Ordered List <code class="inline">&lt;ol&gt;</code></h2>
+                    <p> Used when the <b>sequence of items is critical</b> (e.g., a step-by-step installation guide
+                        or a ranking). By default, these use numbers (1, 2, 3...).
+                    </p>
+                    <pre style="margin:0;">&lt;ol&gt;
+  &lt;li&gt;Open Editor&lt;/li&gt;
+  &lt;li&gt;Write HTML&lt;/li&gt;
+  &lt;li&gt;Save as .html&lt;/li&gt;
+&lt;/ol&gt;</pre>
+                    <div class="output-box">
+                        <ol>
+                            <li>Open Editor</li>
+                            <li>Write HTML</li>
+                            <li>Save as .html</li>
+                        </ol>
+                    </div>
+                </div>
+            </div>
+
+            <table class="html-table" style="margin-top:15px;">
+                <thead>
+                    <tr>
+                        <th>Attribute</th>
+                        <th>Value</th>
+                        <th>Description</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><code>type</code></td>
+                        <td><code>"1"</code></td>
+                        <td class="desc">Numbers — Default (1, 2, 3)</td>
+                    </tr>
+                    <tr>
+                        <td><code>type</code></td>
+                        <td><code>"A"</code></td>
+                        <td class="desc">Uppercase letters (A, B, C)</td>
+                    </tr>
+                    <tr>
+                        <td><code>type</code></td>
+                        <td><code>"a"</code></td>
+                        <td class="desc">Lowercase letters (a, b, c)</td>
+                    </tr>
+                    <tr>
+                        <td><code>type</code></td>
+                        <td><code>"I"</code></td>
+                        <td class="desc">Uppercase Roman numerals (I, II, III)</td>
+                    </tr>
+                    <tr>
+                        <td><code>type</code></td>
+                        <td><code>"i"</code></td>
+                        <td class="desc">Lowercase Roman numerals (i, ii, iii)</td>
+                    </tr>
+                    <tr>
+                        <td><code>start</code></td>
+                        <td><code>"5"</code></td>
+                        <td class="desc">Begin the list from number 5</td>
+                    </tr>
+                    <tr>
+                        <td><code>reversed</code></td>
+                        <td>(Boolean)</td>
+                        <td class="desc">Count down: 3, 2, 1</td>
+                    </tr>
+                </tbody>
+            </table>
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:20px 60px;">
+                <div>
+                    <h3>Code</h3>
+                    <pre style="margin:0;">&lt;ol type="A" start="1"&gt;</pre>
+
+
+
+                    <!-- ── Description List ── -->
+                    <h2>3. Description List (&lt;dl&gt;)</h2>
+                    <p> This is a <b>"Dictionary" style list</b>.
+                        Used to define terms and their corresponding descriptions. It does not use bullets or numbers.
+                    </p>
+                    <ul class="list">
+                        <li><b>Parent Tag:</b> <code>&lt;dl&gt;</code> (Description List)</li>
+                        <li><b>Term Tag:</b> <code>&lt;dt&gt;</code> (Description Term) — The word being defined.</li>
+                        <li><b>Data Tag:</b> <code>&lt;dd&gt;</code> (Description Data) — The definition.</li>
+                    </ul>
+                    <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:20px 60px;">
+                        <div>
+                            <h3>Code</h3>
+                            <pre style="margin:0;">
+&lt;dl&gt;
+    &lt;dt&gt;IP Address&lt;/dt&gt;
+    &lt;dd&gt;A unique string of numbers identifying each computer on the internet.&lt;/dd&gt;
+    &lt;dt&gt;DNS&lt;/dt&gt;
+    &lt;dd>Domain Name System — translates domain names into IP addresses.&lt;/dd&gt;
+&lt;/dl&gt;
+
+</pre>
+                            Output
+                            <div class="output-box">
+                                <dl>
+                                    <dt>IP Address</dt>
+                                    <dd>A unique string of numbers identifying each computer on the internet.</dd>
+                                    <dt>DNS</dt>
+                                    <dd>Domain Name System — translates domain names into IP addresses.</dd>
+                                </dl>
+                            </div>
+
+
+                            <!-- ── Nested Lists ── -->
+                            <h2>4. Nested Lists (Hierarchy)</h2>
+                            <p> In engineering, we often deal with <b>hierarchical data</b>.
+                                You can place a new list inside an <code>&lt;li&gt;</code> tag of another list to create
+                                sub-menus. </p>
+                            <div class="insight-box red"> <strong> The Golden Rule</strong> Always close the child list
+                                <b>inside</b> the parent's <code>&lt;li&gt;</code> tag.
+                            </div>
+                            <div>
+                                <div>
+                                    <h3>Code</h3>
+                                    <pre style="margin:0;">
+&lt;ul&gt;
+    &lt;li&gt;Frontend
+        &lt;ul&gt;
+            &lt;li&gt;HTML&lt;/li&gt;
+            &lt;li&gt;CSS&lt;/li&gt;
+        &lt;/ul&gt;
+    &lt;/li&gt;
+    &lt;li&gt;Backend&lt;/li&gt;
+&lt;/ul&gt;
+                            </pre>
+
+
+                                    Output:
+                                    <div class="output-box">
+                                        <ul>
+                                            <li>Frontend
+                                                <ul>
+                                                    <li>HTML</li>
+                                                    <li>CSS</li>
+                                                </ul>
+                                            </li>
+                                            <li>Backend</li>
+                                        </ul>
+                                    </div>
+                                </div>
+    </section>
+
+<section id="text-formatting">
+        <div class="topic">
+            <h1><span class="section-num">08</span>Table</h1>
+            <p>An HTML Table is a structured layout used to organize and display data in a grid format consisting of rows and columns. It is primarily used to present complex information—like marksheets, schedules, or database records—in a clear, readable way.</p>
+    <h2>1. The Core Table Tags</h2>
+    <ul class="list">
+        <li><code>&lt;table&gt;</code> — The main container that wraps the entire data set.</li>
+        <li><code>&lt;tr&gt;</code> (Table Row) — Defines a horizontal row of cells.</li>
+        <li><code>&lt;th&gt;</code> (Table Header) — Header cell. Text is <b>bold and centered</b> by default.</li>
+        <li><code>&lt;td&gt;</code> (Table Data) — Standard content cell. Text is regular and left-aligned.</li>
+    </ul>
+
+    <h2>2. Advanced Structural Tags (Semantic Sections)</h2>
+    <p>When dealing with large datasets, engineers use these semantic grouping tags:</p>
+    <ul class="list">
+        <li><code>&lt;thead&gt;</code> — Groups the header content.</li>
+        <li><code>&lt;tbody&gt;</code> — Groups the main body content.</li>
+        <li><code>&lt;tfoot&gt;</code> — Groups the footer/summary content (like a "Total" row).</li>
+        <li><code>&lt;caption&gt;</code> — Provides a title for the table (placed immediately after the opening
+            <code>&lt;table&gt;</code> tag).</li>
+    </ul>
+
+    <!-- <h2>3. Merging Cells: Spanning</h2>
+    <p>This is where students often get confused. We frequently need to merge cells horizontally or vertically.</p>
+
+    <h3>colspan (Column Span)</h3>
+    <p>Used to merge cells <b>across multiple columns (horizontally)</b>.</p>
+    <p style="padding-left:60px;">Example: <code>&lt;td colspan="2"&gt;</code> merges two columns into one wide cell.
+    </p>
+
+    <h3>rowspan (Row Span)</h3>
+    <p>Used to merge cells <b>across multiple rows (vertically)</b>.</p>
+    <p style="padding-left:60px;">Example: <code>&lt;td rowspan="3"&gt;</code> merges three rows into one tall cell.</p> -->
+
+    <h2>3. Key Table Attributes</h2>
+    <table class="html-table">
+        <thead>
+            <tr>
+                <th>Attribute</th>
+                <th>Purpose</th>
+                <th>Use Case</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><code>border</code></td>
+                <td class="desc">Adds a visible outline.</td>
+                <td class="desc">Use <code>border="1"</code> for quick debugging in the lab.</td>
+            </tr>
+            <tr>
+                <td><code>cellpadding</code></td>
+                <td class="desc">Space between cell wall and content.</td>
+                <td class="desc">(Legacy) Now handled by CSS <code>padding</code>.</td>
+            </tr>
+            <tr>
+                <td><code>cellspacing</code></td>
+                <td class="desc">Space between individual cells.</td>
+                <td class="desc">(Legacy) Now handled by CSS <code>border-spacing</code>.</td>
+            </tr>
+            <tr>
+                <td><code>width</code></td>
+                <td class="desc">Sets the table width (e.g., <code>100%</code>).</td>
+                <td class="desc">Ensures the table scales to the container size.</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h2>4. The "Standard" Table Example</h2>
+    <pre>
+&lt;table border="1"&gt;
+    &lt;caption&gt;Student Database&lt;/caption&gt;
+    &lt;thead&gt;
+        &lt;tr&gt;
+            &lt;th&gt;ID&lt;/th&gt;
+            &lt;th&gt;Name&lt;/th&gt;
+            &lt;th colspan="2">Department&lt;/th&gt;
+        &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+        &lt;tr&gt;
+            &lt;td rowspan="2"&gt;001&lt;/td&gt;
+            &lt;td&gt;Raj&lt;/td&gt;
+            &lt;td&gt;CS&lt;/td&gt;
+            &lt;td&gt;Web Dev&lt;/td&gt;
+        &lt;/tr&gt;
+        &lt;tr&gt;
+            &lt;td&gt;Amit&lt;/td&gt;
+            &lt;td&gt;IT&lt;/td&gt;
+            &lt;td&gt;Networking&lt;/td&gt;
+        &lt;/tr&gt;
+    &lt;/tbody&gt;
+    &lt;tfoot&gt;
+        &lt;tr&gt;
+            &lt;td colspan="4"&gt;Total Students: 2&lt;/td&gt;
+        &lt;/tr&gt;
+    &lt;/tfoot&gt;
+&lt;/table&gt;
+</pre>
+    Output
+    <div class="output-box">
+
+        <table border="1">
+            <caption>Student Database</caption>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Name</th>
+                    <th colspan="2">Department</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td rowspan="2">001</td>
+                    <td>Raj</td>
+                    <td>CS</td>
+                    <td>Web Dev</td>
+                </tr>
+                <tr>
+                    <td>Amit</td>
+                    <td>IT</td>
+                    <td>Networking</td>
+                </tr>
+            </tbody>
+            <tfoot>
+                <tr>
+                    <td colspan="4">Total Students: 2</td>
+                </tr>
+            </tfoot>
+        </table>
+    </div>
+    </section>
+
+<section>
+    <h1>    Media Tags</h1>
+    <!-- IMG -->
+    <h2>1. The &lt;img&gt; Tag (The Image Element)</h2>
+    <p> The <code>&lt;img&gt;</code> tag is a <b>void element (self-closing)</b>. It is used to embed an image in a web
+        page. </p>
+    <table class="html-table">
+        <thead>
+            <tr>
+                <th>Attribute</th>
+                <th>Purpose</th>
+                <th>Use Case</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><code>src</code></td>
+                <td class="desc"><b>Mandatory.</b> The URL/Path of the image.</td>
+                <td class="desc">Can be relative (<code>./img.jpg</code>) or absolute (<code>https://...</code>).</td>
+            </tr>
+            <tr>
+                <td><code>alt</code></td>
+                <td class="desc"><b>Mandatory (for SEO/A11y).</b> Alternate text if image fails to load.</td>
+                <td class="desc">Essential for Screen Readers and Web Crawlers.</td>
+            </tr>
+            <tr>
+                <td><code>width / height</code></td>
+                <td class="desc">Defines the dimensions in pixels.</td>
+                <td class="desc">Always set these to prevent "Layout Shift" while the page loads.</td>
+            </tr>
+            <tr>
+                <td><code>loading</code></td>
+                <td class="desc">Controls how the image loads.</td>
+                <td class="desc">Use <code>loading="lazy"</code> to improve page performance.</td>
+            </tr>
+            <tr>
+                <td><code>title</code></td>
+                <td class="desc">Provides a tooltip on hover.</td>
+                <td class="desc">Purely for UI/UX.</td>
+            </tr>
+        </tbody>
+    </table>
+    <pre>&lt;img src="./photo.jpg" alt="A student coding on a laptop" width="400" height="300" loading="lazy" title="B.Tech Lab Session"&gt;</pre>
+    <!-- VIDEO -->
+    <h2>2. The &lt;video&gt; Tag (The Video Element)</h2>
+    <p> The <code>&lt;video&gt;</code> tag is a <b>container element</b>. It allows for native video playback without
+        needing third-party plugins like Flash. </p>
+    <table class="html-table">
+        <thead>
+            <tr>
+                <th>Attribute</th>
+                <th>Purpose</th>
+                <th>Why we use?</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><code>src</code></td>
+                <td class="desc">Path to the video file.</td>
+                <td class="desc">Better to use the <code>&lt;source&gt;</code> child tag for multiple formats.</td>
+            </tr>
+            <tr>
+                <td><code>controls</code></td>
+                <td class="desc">Displays play, pause, and volume buttons.</td>
+                <td class="desc">Without this, the video is just a static frame unless controlled by JS.</td>
+            </tr>
+            <tr>
+                <td><code>autoplay</code></td>
+                <td class="desc">Starts the video as soon as the page loads.</td>
+                <td class="desc">Most browsers <b>block autoplay</b> unless the video is also <code>muted</code>.</td>
+            </tr>
+            <tr>
+                <td><code>muted</code></td>
+                <td class="desc">Mutes the audio by default.</td>
+                <td class="desc">Required for background video loops.</td>
+            </tr>
+            <tr>
+                <td><code>loop</code></td>
+                <td class="desc">Restarts the video when it ends.</td>
+                <td class="desc">Great for UI backgrounds.</td>
+            </tr>
+            <tr>
+                <td><code>poster</code></td>
+                <td class="desc">Image to show while video is downloading.</td>
+                <td class="desc">Prevents a "black box" while the user waits.</td>
+            </tr>
+            <tr>
+                <td><code>preload</code></td>
+                <td class="desc">Tells the browser how much data to buffer.</td>
+                <td class="desc">Values: <code>none</code>, <code>metadata</code>, or <code>auto</code>.</td>
+            </tr>
+        </tbody>
+    </table>
+    <div class="insight-box green"> <strong>💡 Source Priority Pro-Tip</strong> Use multiple <code>&lt;source&gt;</code>
+        tags. The browser will try the first format it understands. If none work, it shows the fallback text. </div>
+
+
+    <pre>&lt;video controls poster="thumbnail.jpg" preload="metadata"&gt;
+    &lt;source src="movie.mp4" type="video/mp4"&gt;
+    &lt;source src="movie.ogg" type="video/ogg"&gt;
+<!-- Your browser does not support the video tag. -->
+&lt;/video&gt;</pre>
+    <!-- AUDIO -->
+    <h2>3. The &lt;audio&gt; Tag</h2>
+    <p>Similar to the video tag, this is used for sound files.</p>
+    <ul class="list">
+        <li><code>src</code> — Path to the audio file (MP3, WAV, OGG).</li>
+        <li><code>controls</code> — Shows the play/seek bar.</li>
+        <li><code>loop</code> / <code>muted</code> / <code>autoplay</code> — Functions exactly like the video
+            attributes.</li>
+    </ul>
+    <pre>&lt;audio controls loop&gt;
+    &lt;source src="background-music.mp3" type="audio/mp3"&gt;
+    &lt;source src="background-music.ogg" type="audio/ogg"&gt;
+&lt;/audio&gt;
+</pre>
+    <!-- IFRAME -->
+    <h2>4. The &lt;iframe&gt; Tag (Inline Frame)</h2>
+    <p> The <code>&lt;iframe&gt;</code> is used to embed another HTML page inside your current page (e.g., a Google Map
+        or a YouTube video). </p>
+    <table class="html-table">
+        <thead>
+            <tr>
+                <th>Attribute</th>
+                <th>Purpose</th>
+                <th>Engineering Logic</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><code>src</code></td>
+                <td class="desc">The URL of the page to embed.</td>
+                <td class="desc">Can be a YouTube link, Google Maps embed, etc.</td>
+            </tr>
+            <tr>
+                <td><code>frameborder</code></td>
+                <td class="desc">(Deprecated) Border around iframe.</td>
+                <td class="desc">Use CSS
+                    <code>border</code> property instead.
+                </td>
+            </tr>
+            <tr>
+                <td><code>allowfullscreen</code></td>
+                <td class="desc">Allows the iframe content to go fullscreen.</td>
+                <td class="desc">Required for YouTube embeds to work in fullscreen.</td>
+            </tr>
+            <tr>
+                <td><code>sandbox</code></td>
+                <td class="desc"><b>Crucial for Security.</b> Restricts what the embedded page can do.</td>
+                <td class="desc">Prevents scripts, pop-ups, and form submissions from the embedded page.</td>
+            </tr>
+        </tbody>
+    </table>
+    <pre>&lt;iframe&gt;
+src="https://www.youtube.com/embed/VIDEO_ID"
+width="560"
+height="315"
+allowfullscreen
+sandbox="allow-scripts allow-same-origin">
+&lt;/iframe&gt;
+</pre>
+</section>
+    <section id="input">
+        <div class="topic">
+            <h1>INPUT TAG </h1>
+            <p>The &lt;input&gt; tag is a versatile element used within HTML forms to create interactive controls that accept data from the user. Depending on its type attribute (like text, password, or checkbox), it allows users to enter information, select options, or click buttons.</p>
+            <h2>1. Common Input Types</h2>
+                <table class="html-table">
+                    <thead>
+                        <tr>
+                            <th>Type</th>
+                            <th>Description</th>
+                            <th>Example Code</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><code>text</code></td>
+                            <td class="desc">Standard single-line text box.</td>
+                            <td><code>&lt;input type="text"&gt;</code></td>
+                        </tr>
+                        <tr>
+                            <td><code>password</code></td>
+                            <td class="desc">Masks characters (dots/stars).</td>
+                            <td><code>&lt;input type="password"&gt;</code></td>
+                        </tr>
+                        <tr>
+                            <td><code>email</code></td>
+                            <td class="desc">Validates the @ and . format.</td>
+                            <td><code>&lt;input type="email"&gt;</code></td>
+                        </tr>
+                        <tr>
+                            <td><code>number</code></td>
+                            <td class="desc">Only allows digits; adds up/down arrows.</td>
+                            <td><code>&lt;input type="number"&gt;</code></td>
+                        </tr>
+                        <tr>
+                            <td><code>radio</code></td>
+                            <td class="desc">Select one from a group.</td>
+                            <td><code>&lt;input type="radio" name="gender"&gt;</code></td>
+                        </tr>
+                        <tr>
+                            <td><code>checkbox</code></td>
+                            <td class="desc">Select multiple options.</td>
+                            <td><code>&lt;input type="checkbox"&gt;</code></td>
+                        </tr>
+                        <tr>
+                            <td><code>color</code></td>
+                            <td class="desc">Opens a system color picker.</td>
+                            <td><code>&lt;input type="color"&gt;</code></td>
+                        </tr>
+                        <tr>
+                            <td><code>date</code></td>
+                            <td class="desc">Opens a calendar picker.</td>
+                            <td><code>&lt;input type="date"&gt;</code></td>
+                        </tr>
+                        <tr>
+                            <td><code>file</code></td>
+                            <td class="desc">Opens the file explorer for uploads.</td>
+                            <td><code>&lt;input type="file"&gt;</code></td>
+                        </tr>
+                        <tr>
+                            <td><code>submit</code></td>
+                            <td class="desc">A button that sends form data to a server.</td>
+                            <td><code>&lt;input type="submit"&gt;</code></td>
+                        </tr>
+                        <tr>
+                            <td><code>search</code></td>
+                            <td class="desc">Adds
+
+
+                    </td>
+            </tr>
+            </tbody>
+            </table>
+
+        </div>
+
+    </section>
+    <section id="connectors">
+        <div class="topic">
+            <h1><span class="section-num">10</span> The "Connectors" — &lt;link&gt; &amp; &lt;script&gt;</h1>
+            <p>
+                HTML pages rarely live alone. They connect to external <b>CSS files</b> (for styling)
+                and <b>JavaScript files</b> (for logic). These two tags make those connections.
+            </p>
+
+            <div class="connector-grid">
+                <div class="connector-card">
+                    <h4>&lt;link&gt; — Connect CSS</h4>
+                    <p style="padding:0;font-size:0.85em;color:var(--muted);">Placed inside <code
+                            class="inline">&lt;head&gt;</code></p>
+                    <pre style="margin:10px 0 0;">&lt;head&gt;
+  &lt;link rel="stylesheet"
+        href="style.css"&gt;
+&lt;/head&gt;</pre>
+                </div>
+                <div class="connector-card">
+                    <h4>&lt;script&gt; — Connect JS</h4>
+                    <p style="padding:0;font-size:0.85em;color:var(--muted);">Placed at the <b>bottom</b> of <code
+                            class="inline">&lt;body&gt;</code></p>
+                    <pre style="margin:10px 0 0;">&lt;body&gt;
+  &lt;!-- your HTML content --&gt;
+
+  &lt;script src="app.js"&gt;&lt;/script&gt;
+&lt;/body&gt;</pre>
+                </div>
+            </div>
+
+            <div class="note-box orange">
+                <strong>Why &lt;script&gt; at the bottom?</strong>
+                HTML is read top-to-bottom. If you put the <code class="inline">&lt;script&gt;</code> in the
+                <code class="inline">&lt;head&gt;</code>, JavaScript will run <em>before</em> the HTML elements
+                are built — so it won't find them. Placing it at the bottom of <code class="inline">&lt;body&gt;</code>
+                ensures <b>all HTML loads first</b>, then logic runs.
+            </div>
+
+            <h3>Complete Connection Example</h3>
+            <pre>&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;title&gt;My Page&lt;/title&gt;
+
+    &lt;!--  CSS Connector (in HEAD) --&gt;
+    &lt;link rel="stylesheet" href="style.css"&gt;
+&lt;/head&gt;
+&lt;body&gt;
+
+    &lt;h1&gt;Hello World&lt;/h1&gt;
+
+    &lt;!-- JS Connector (at bottom of BODY) --&gt;
+    &lt;script src="app.js"&gt;&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+        </div>
+    </section>
+    <section id="connectors">
+        <div class="topic">
+            <h1><span class="section-num">11</span>Anchor tag — &lt;a&gt;</h1>
+      
+            <p>The <a> tag is the fundamental building block of the internet. Its primary job is to create hyperlinks, which allow users to navigate between different web pages, files, or specific locations within a single document.
+        
+        It is an inline element — it does not start on a new line and only takes up as much width as the text or image inside it.</p>
+    <h2>1. Basic Syntax</h2>    <p>To create a link, you wrap the "clickable" content between the opening and closing tags. The <code>href</code> attribute is <b>mandatory</b> — it tells the browser where to go.</p>    <pre>&lt;a href="https://www.google.com"&gt;Visit Google&lt;/a&gt;</pre>    <div class="output-box">        <a href="https://www.google.com" target="_blank" rel="noopener noreferrer">Visit Google</a>    </div>   
+     <h2>2. Key Attributes</h2>    <h3>A. href (Hypertext Reference)</h3>    <p>This is the <b>destination</b>. It can take several types of values:</p>    <div class="link-type-grid">        <div class="link-card">            <span class="lc-type">Absolute URL</span>            <p>Links to an external site.</p>            <pre>href="https://example.com"</pre>        </div>        <div class="link-card">            <span class="lc-type">Relative Path</span>            <p>Links to a file inside your project.</p>            <pre>href="about.html"</pre>        </div>        <div class="link-card">            <span class="lc-type">Fragment ID</span>            <p>Jumps to an element with a specific <code>id</code> on the same page.</p>            <pre>href="#section1"</pre>        </div>        <div class="link-card">            <span class="lc-type">mailto: Protocol</span>            <p>Opens the user's default email client.</p>            <pre>href="mailto:info@univ.edu"</pre>        </div>        <div class="link-card">            <span class="lc-type">tel: Protocol</span>            <p>Opens the dialer on mobile devices.</p>            <pre>href="tel:+919876543210"</pre>        </div>        <div class="link-card">            <span class="lc-type">download</span>            <p>Prompts browser to download instead of open.</p>            <pre>href="notes.pdf" download</pre>        </div>    </div>    <h3>B. target — Where the link opens</h3>    <table class="html-table">        <thead><tr><th>Value</th><th>Behavior</th></tr></thead>        <tbody>            <tr><td><code>_self</code></td><td class="desc">Default — Opens in the same tab.</td></tr>            <tr><td><code>_blank</code></td><td class="desc">Opens in a brand-new tab.</td></tr>        </tbody>    </table>    <h3>C. rel="noopener noreferrer" — Security</h3>    <div class="insight-box red">        <strong> Crucial Security Concept — Tab-Nabbing</strong>        When using <code>target="_blank"</code>, <b>always</b> add <code>rel="noopener noreferrer"</code>.        Without it, the newly opened page can use <code>window.opener</code> to seize control of        your original tab — a well-known exploit called <em>"tab-nabbing."</em>    </div> 
+<a href="https://ieee.org" target="_blank" rel="noopener noreferrer">IEEE Portal</a>
+
+<a href="https://ieee.org" target="_blank">IEEE Portal</a>
+    <h2>3. The Fragment Identifier (Internal Links)</h2>    <p>Using the Fragment Identifier allows for a <b>"Single Page"</b> navigation experience — the browser smoothly scrolls to that section without loading a new page.</p>    
+    <pre>&lt;!-- Step 1: The Trigger (link) --&gt;
+<a href="#lab-results">View Results</a>
+</pre>
+<!-- <section id="lab-results"> -->
+<!-- <h2>Lab Results</h2> -->
+</section>
+    <div class="note-box green">        <strong>Fragment IDs in Action</strong>        Every section in this very document uses fragment IDs! Try clicking the navigation links in the header. The URL changes to something like <code>#anchor-tag</code> — that's the fragment identifier at work.    </div>    <h2>4. Visual States (CSS Pseudo-classes)</h2>    <p>Browsers track the <b>"state"</b> of a link automatically. You can style each state independently in CSS:</p>    <table class="html-table">        <thead><tr><th>State</th><th>CSS Selector</th><th>Description</th></tr></thead>        <tbody>            <tr><td class="desc">Link</td><td><code>a:link</code></td><td class="desc">A normal, unvisited link.</td></tr>            <tr><td class="desc">Visited</td><td><code>a:visited</code></td><td class="desc">A link the user has already clicked.</td></tr>            <tr><td class="desc">Hover</td><td><code>a:hover</code></td><td class="desc">When the user's mouse is over the link.</td></tr>            <tr><td class="desc">Active</td><td><code>a:active</code></td><td class="desc">The exact moment the link is being clicked.</td></tr>        </tbody>    </table>    <pre>a:link    { color: blue; }
+a:visited { color: purple; }
+a:hover   { color: orange; text-decoration: none; }
+a:active  { color: red; }</pre>
+    <h2>5. Live Implementation Demo</h2>   
+     <div class="anchor-states-demo" id="nav-demo">       
+         <fieldset>      
+              <legend style="font-weight:700;color:var(--brown);padding:0 12px;">Quick Navigation (Hover to see states)</legend>            <p style="padding:10px 0 0;">Go to: <a href="#forms-deep">Registration Form ↓</a></p>            <p>Research: <a href="https://ieee.org" target="_blank" rel="noopener noreferrer">IEEE Portal ↗</a></p>            <p>Help: <a href="mailto:help@college.edu">Email the Lab ✉</a></p>            <p>Call: <a href="tel:+919876543210">+91 98765 43210 📞</a></p>            <p>Download: <a href="notes.pdf" download>Download Notes PDF ⬇</a></p>        </fieldset>    </div>    <button class="Question" onclick="toggleAnswer('qa-anchor')">Why is rel="noopener noreferrer" important?</button>    <div class="answer" id="qa-anchor">        When a page opens via <code>target="_blank"</code>, the new page gains access to        <code>window.opener</code> — a reference to your original page. A malicious site could        then silently <em>redirect your original tab</em> to a phishing page while you're        looking at the new tab.<br><br>        <code>rel="noopener"</code> — Cuts off the <code>window.opener</code> reference.<br>        <code>rel="noreferrer"</code> — Also hides the referrer header (extra privacy).<br><br>        <b>Always use both together when opening external links in new tabs.</b>    </div></div>
+        </div>
+    </section>
+
+    <section id="forms">
+        <div class="topic">
+            <h1><span class="section-num">11</span> Forms</h1>
+            <p>
+                HTML forms collect user input and send it to a server.
+                The <code class="inline">action</code> attribute tells it <em>where</em> to send the data,
+                and <code class="inline">method</code> tells it <em>how</em>.
+            </p>
+
+            <h2>Basic Form Structure</h2>
+            <pre>&lt;form action="submit.html" method="POST"&gt;
+
+  &lt;input type="text"&gt;
+  &lt;input type="email"&gt;
+  &lt;input type="password"&gt;
+
+  &lt;input type="radio"&gt;
+  &lt;input type="checkbox"&gt;
+
+  &lt;input type="submit"&gt;
+
+&lt;/form&gt;</pre>
+            <h2>The label &amp; id Connection — Accessibility (A11y)</h2>
+            <p>
+                Every input needs a <code class="inline">&lt;label&gt;</code>. The
+                <code class="inline">for</code> attribute of the label must <b>exactly match</b> the
+                <code class="inline">id</code> of the input.
+            </p>
+            <div class="note-box green">
+                <strong>Why does this matter?</strong>
+                If a user clicks the <em>text</em> "Username", the cursor automatically jumps into the
+                input box. This is vital for <b>Accessibility (A11y)</b> — including users who rely
+                on screen readers or keyboard navigation.
+            </div>
+
+            <pre>&lt;!-- CORRECT — label is connected to input via id --&gt;
+&lt;label for="username"&gt;Username:&lt;/label&gt;
+&lt;input type="text" id="username" name="user"&gt;
+
+&lt;!--  WRONG — no connection, poor accessibility --&gt;
+&lt;label&gt;Username:&lt;/label&gt;
+&lt;input type="text"&gt;</pre>
+
+            <!-- ── NEW: fieldset + legend ── -->
+            <h2>Form Grouping — &lt;fieldset&gt; &amp; &lt;legend&gt;</h2>
+            <p>
+                In engineering, we don't just "throw" inputs on a page. We <b>group them logically</b>
+                (e.g., "Personal Details" vs. "Academic Details").
+                <code class="inline">&lt;fieldset&gt;</code> creates the group box, and
+                <code class="inline">&lt;legend&gt;</code> creates the caption on the border.
+            </p>
+
+            <pre>&lt;fieldset&gt;
+    &lt;legend&gt;Personal Details&lt;/legend&gt;
+
+    &lt;label for="fname"&gt;First Name:&lt;/label&gt;
+    &lt;input type="text" id="fname" name="first_name"&gt;
+
+    &lt;label for="email"&gt;Email:&lt;/label&gt;
+    &lt;input type="email" id="email" name="student_email"&gt;
+&lt;/fieldset&gt;</pre>
+
+            <h4>Live Demo — Professional Form with Grouping:</h4>
+            <div class="form-demo">
+                <form action="#" method="POST" onsubmit="return false;">
+                    <fieldset>
+                        <legend>Personal Details</legend>
+                        <label for="std-name">Full Name:</label>
+                        <input type="text" id="std-name" name="student_name" placeholder="Enter your full name">
+                        <label for="std-email">Email Address:</label>
+                        <input type="email" id="std-email" name="student_email" placeholder="name@example.com">
+                        <label for="std-pass">Password:</label>
+                        <input type="password" id="std-pass" name="password" placeholder="Min 8 characters">
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Academic Details</legend>
+                        <label for="course">Course:</label>
+                        <select id="course" name="std_course">
+                            <option value="">-- Select Course --</option>
+                            <option value="cs">B.Tech Computer Science</option>
+                            <option value="it">B.Tech Information Technology</option>
+                            <option value="ec">B.Tech Electronics</option>
+                        </select>
+
+                        <label>Gender:</label>
+                        <div class="radio-group">
+                            <label><input type="radio" name="gender" value="male"> Male</label>
+                            <label><input type="radio" name="gender" value="female"> Female</label>
+                            <label><input type="radio" name="gender" value="other"> Other</label>
+                        </div>
+
+                        <label>Skills:</label>
+                        <div class="check-group">
+                            <label><input type="checkbox" name="skills" value="html"> HTML</label>
+                            <label><input type="checkbox" name="skills" value="css"> CSS</label>
+                            <label><input type="checkbox" name="skills" value="js"> JavaScript</label>
+                            <label><input type="checkbox" name="skills" value="python"> Python</label>
+                        </div>
+                    </fieldset>
+
+                    <button type="submit" class="submit-btn">Submit Registration</button>
+                </form>
+            </div>
+
+            <button class="Question" onclick="toggleAnswer('qa-getpost')">GET vs POST — What's the difference? (Click to
+                Reveal)</button>
+            <div class="answer" id="qa-getpost">
+                <b>GET:</b> Sends data in the URL bar — e.g., <code class="inline">search.html?q=html+tutorial</code>
+                <br>Visible to everyone. Used for searches.<br><br>
+                <b>POST:</b> Sends data <em>hidden</em> in the HTTP request body.
+                Used for passwords, registrations, sensitive data.
+                <b>Always use POST for forms with passwords.</b>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ══════════════════════════════════════════════════════════ -->
+    <!--  SECTION 12 — CLASS vs ID ← NEW                           -->
+    <!-- ══════════════════════════════════════════════════════════ -->
+    <section id="class-id">
+        <div class="topic">
+            <h1><span class="section-num">12</span> Class vs ID</h1>
+            <p>
+                Both are <b>attributes</b> that let CSS and JavaScript target specific elements.
+                But they have a critical difference:
+            </p>
+
+            <table class="html-table">
+                <tr>
+                    <th>Feature</th>
+                    <th>id — Unique</th>
+                    <th>class — Reusable</th>
+                </tr>
+                <tr>
+                    <td class="desc">Symbol in CSS</td>
+                    <td><code class="inline">#header</code></td>
+                    <td><code class="inline">.text-red</code></td>
+                </tr>
+                <tr>
+                    <td class="desc">How many times?</td>
+                    <td class="desc">Only <b>once</b> per page</td>
+                    <td class="desc"><b>Multiple</b> elements can share it</td>
+                </tr>
+                <tr>
+                    <td class="desc">Used for</td>
+                    <td class="desc">Targeting 1 specific element</td>
+                    <td class="desc">Styling/grouping multiple elements</td>
+                </tr>
+                <tr>
+                    <td class="desc">JS Selector</td>
+                    <td><code class="inline">getElementById('id')</code></td>
+                    <td><code class="inline">getElementsByClassName('cls')</code></td>
+                </tr>
+                <tr>
+                    <td class="desc">CSS Specificity</td>
+                    <td class="desc"><b>Higher</b> (overrides class)</td>
+                    <td class="desc">Lower</td>
+                </tr>
+            </table>
+
+            <pre>&lt;!-- HTML --&gt;
+&lt;h1 id="page-title"&gt;This is unique&lt;/h1&gt;
+
+&lt;p class="highlight"&gt;First paragraph&lt;/p&gt;
+&lt;p class="highlight"&gt;Second paragraph&lt;/p&gt;
+
+/* CSS */
+#page-title  { color: brown; }     /* Targets exactly 1 element */
+.highlight   { background: yellow; } /* Targets ALL with this class */</pre>
+        </div>
+    </section>
+
+    <section id="dom">
+        <div class="topic">
+            <h1><span class="section-num">13</span> DOM</h1>
+            <p>
+                <b>DOM (Document Object Model)</b> is a <b>tree structure</b> of HTML used by
+                JavaScript to manipulate a webpage. When a browser loads your HTML, it converts
+                it into a live tree of objects that JavaScript can read and change.
+            </p>
+
+            <div class="dom-tree">
+                <span class="node">document</span>
+                └── <span class="node">&lt;html&gt;</span>
+                ├── <span class="node">&lt;head&gt;</span>
+                │ └── <span class="node">&lt;title&gt;</span>
+                │ └── <span class="text">"My Page"</span>
+                └── <span class="node">&lt;body&gt;</span>
+                ├── <span class="node">&lt;h1&gt;</span>
+                │ └── <span class="text">"Hello World"</span>
+                └── <span class="node">&lt;p&gt;</span>
+                └── <span class="text">"Some text"</span>
+            </div>
+
+            <h3>Manipulating the DOM with JavaScript</h3>
+            <pre>// Select an element
+let heading = document.getElementById('main-title');
+
+// Change its content
+heading.textContent = "New Title!";
+
+// Change its style
+heading.style.color = "brown";
+
+// Create a new element
+let newPara = document.createElement('p');
+newPara.textContent = "Added dynamically!";
+document.body.appendChild(newPara);</pre>
+
+            <button class="Question" onclick="toggleAnswer('qa-dom')">Why is the DOM important? (Click to
+                Reveal)</button>
+            <div class="answer" id="qa-dom">
+                Without the DOM, JavaScript couldn't interact with HTML at all.<br><br>
+                The DOM is what makes pages <b>dynamic</b> — every time you click a button and
+                something changes without reloading the page, that's JavaScript manipulating the DOM.<br><br>
+                Frameworks like <b>React, Vue, and Angular</b> are all built on top of the DOM concept.
+            </div>
+        </div>
+    </section>
+
+
+    <script>
+        // Toggle Q&A answers
+        function toggleAnswer(id) {
+            const ans = document.getElementById(id);
+            if (ans) {
+                ans.classList.toggle('show');
+            }
+        }
+    </script>
+
+</body>
+
+</html>
